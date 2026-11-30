@@ -1,0 +1,50 @@
+{
+  "series": "AI導入の現場で教えていること #84",
+  "output": "images/week17-verdict-minutes.mp4",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "会議の議事録、\n[AIに頼んでいい?]",
+      "sub": "最後の1つは要注意",
+      "sec": 2.5,
+      "result_title": "今日判定するのはこの3つ",
+      "result": [
+        "文字起こしを要約する",
+        "決定事項を抜き出す",
+        "確認せずに配る"
+      ]
+    },
+    {
+      "type": "verdict",
+      "label": "文字起こしを\n要約する",
+      "stamp": "アリ",
+      "good": true,
+      "sub": "録音は参加者の了承を取って",
+      "sec": 2.0
+    },
+    {
+      "type": "verdict",
+      "label": "決定事項を\n抜き出す",
+      "stamp": "アリ",
+      "good": true,
+      "sub": "担当と期限は自分で確かめる",
+      "sec": 2.0
+    },
+    {
+      "type": "verdict",
+      "label": "確認せずに\n配る",
+      "stamp": "ナシ",
+      "good": false,
+      "sub": "聞き間違いや抜けがある",
+      "sec": 2.0
+    },
+    {
+      "type": "ab",
+      "text": "議事録づくり、どうしてる?",
+      "a": "全部手で書く",
+      "b": "AIの下書きを直す",
+      "sub": "コメントに絵文字1つでOK",
+      "sec": 2.5
+    }
+  ]
+}
