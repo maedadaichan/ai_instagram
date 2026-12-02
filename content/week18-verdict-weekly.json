@@ -1,0 +1,50 @@
+{
+  "series": "AI導入の現場で教えていること #89",
+  "output": "images/week18-verdict-weekly.mp4",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "週報づくり、\n[AIに頼んでいい?]",
+      "sub": "最後の1つは要注意",
+      "sec": 2.5,
+      "result_title": "今日判定するのはこの3つ",
+      "result": [
+        "箇条書きを文章にする",
+        "来週の予定を整理する",
+        "やってないことを足す"
+      ]
+    },
+    {
+      "type": "verdict",
+      "label": "箇条書きを\n文章にする",
+      "stamp": "アリ",
+      "good": true,
+      "sub": "事実は自分のメモから",
+      "sec": 2.0
+    },
+    {
+      "type": "verdict",
+      "label": "来週の予定を\n整理する",
+      "stamp": "アリ",
+      "good": true,
+      "sub": "日付と期限は自分で確かめる",
+      "sec": 2.0
+    },
+    {
+      "type": "verdict",
+      "label": "やってないことを\n足す",
+      "stamp": "ナシ",
+      "good": false,
+      "sub": "書いた内容の責任は自分",
+      "sec": 2.0
+    },
+    {
+      "type": "ab",
+      "text": "週報、どう書いてる?",
+      "a": "全部自分で書く",
+      "b": "AIの下書きを直す",
+      "sub": "コメントに絵文字1つでOK",
+      "sec": 2.5
+    }
+  ]
+}

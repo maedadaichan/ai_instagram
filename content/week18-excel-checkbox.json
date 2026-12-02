@@ -1,0 +1,47 @@
+{
+  "series": "AI導入の現場で教えていること #88",
+  "output": "images/week18-excel-checkbox.mp4",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "AIが作ったToDo、\n[やったか分かる?]",
+      "sub": "AI × Excelの組み合わせ",
+      "sec": 2.5,
+      "result_title": "チェックボックスを入れると",
+      "result": [
+        "■ 見積もりを送る(完了)",
+        "□ 会議室を予約",
+        "□ 資料を印刷"
+      ]
+    },
+    {
+      "type": "chat",
+      "user": "このメモを今週のToDoの表にして",
+      "ai": [
+        "まとめました",
+        "完了 / やること / 期限"
+      ],
+      "sec": 2.0
+    },
+    {
+      "type": "prompt",
+      "text": "Excelに貼って完了の列を選び",
+      "prompt": "挿入 → チェックボックス",
+      "sec": 2.0
+    },
+    {
+      "type": "text",
+      "text": "終わったら\n[クリックするだけ]",
+      "sub": "Microsoft 365のExcelの機能",
+      "sec": 2.0
+    },
+    {
+      "type": "ab",
+      "text": "ToDoの管理、どうしてる?",
+      "a": "紙やメモに書く",
+      "b": "Excelでチェック",
+      "sub": "コメントに絵文字1つでOK",
+      "sec": 2.5
+    }
+  ]
+}

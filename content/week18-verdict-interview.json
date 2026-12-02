@@ -1,0 +1,50 @@
+{
+  "series": "AI導入の現場で教えていること #93",
+  "output": "images/week18-verdict-interview.mp4",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "採用面接の準備、\n[AIに頼んでいい?]",
+      "sub": "ナシが2つあります",
+      "sec": 2.5,
+      "result_title": "今日判定するのはこの3つ",
+      "result": [
+        "質問の案を出す",
+        "応募書類を丸ごと入れる",
+        "合否を決めさせる"
+      ]
+    },
+    {
+      "type": "verdict",
+      "label": "質問の案を\n出す",
+      "stamp": "アリ",
+      "good": true,
+      "sub": "聞いていい質問かは自分で確認",
+      "sec": 2.0
+    },
+    {
+      "type": "verdict",
+      "label": "応募書類を\n丸ごと入れる",
+      "stamp": "ナシ",
+      "good": false,
+      "sub": "応募者の個人情報が入っている",
+      "sec": 2.0
+    },
+    {
+      "type": "verdict",
+      "label": "合否を\n決めさせる",
+      "stamp": "ナシ",
+      "good": false,
+      "sub": "判断するのは人",
+      "sec": 2.0
+    },
+    {
+      "type": "ab",
+      "text": "面接の質問、どう作ってる?",
+      "a": "毎回自分で考える",
+      "b": "AIの案を直す",
+      "sub": "コメントに絵文字1つでOK",
+      "sec": 2.5
+    }
+  ]
+}
