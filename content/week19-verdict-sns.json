@@ -1,0 +1,50 @@
+{
+  "series": "AI導入の現場で教えていること #99",
+  "output": "images/week19-verdict-sns.mp4",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "会社のSNS投稿、\n[AIに頼んでいい?]",
+      "sub": "ナシが2つあります",
+      "sec": 2.5,
+      "result_title": "今日判定するのはこの3つ",
+      "result": [
+        "文章の案を出す",
+        "お客様の写真や声を入れる",
+        "確認せずにそのまま投稿"
+      ]
+    },
+    {
+      "type": "verdict",
+      "label": "文章の案を\n出す",
+      "stamp": "アリ",
+      "good": true,
+      "sub": "日付や数字は自分で確認",
+      "sec": 2.0
+    },
+    {
+      "type": "verdict",
+      "label": "お客様の\n写真や声を入れる",
+      "stamp": "ナシ",
+      "good": false,
+      "sub": "載せていいか許可が先",
+      "sec": 2.0
+    },
+    {
+      "type": "verdict",
+      "label": "確認せずに\nそのまま投稿",
+      "stamp": "ナシ",
+      "good": false,
+      "sub": "会社の名前で出る文章",
+      "sec": 2.0
+    },
+    {
+      "type": "ab",
+      "text": "会社のSNS、どう書いてる?",
+      "a": "毎回ゼロから書く",
+      "b": "AIの案を直す",
+      "sub": "コメントに絵文字1つでOK",
+      "sec": 2.5
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "series": "AI導入の現場で教えていること #96",
+  "output": "images/week19-verdict-contract.mp4",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "契約書の確認、\n[AIに頼んでいい?]",
+      "sub": "ナシが2つあります",
+      "sec": 2.5,
+      "result_title": "今日判定するのはこの3つ",
+      "result": [
+        "言葉の意味を聞く",
+        "契約書を丸ごと入れる",
+        "サインしていいか決めさせる"
+      ]
+    },
+    {
+      "type": "verdict",
+      "label": "言葉の意味を\n聞く",
+      "stamp": "アリ",
+      "good": true,
+      "sub": "一般的な意味として参考に",
+      "sec": 2.0
+    },
+    {
+      "type": "verdict",
+      "label": "契約書を\n丸ごと入れる",
+      "stamp": "ナシ",
+      "good": false,
+      "sub": "相手の名前や条件が入っている",
+      "sec": 2.0
+    },
+    {
+      "type": "verdict",
+      "label": "サインしていいか\n決めさせる",
+      "stamp": "ナシ",
+      "good": false,
+      "sub": "判断は担当者や法務",
+      "sec": 2.0
+    },
+    {
+      "type": "ab",
+      "text": "契約書の言葉、どうしてる?",
+      "a": "分からないまま読む",
+      "b": "AIで意味を調べる",
+      "sub": "コメントに絵文字1つでOK",
+      "sec": 2.5
+    }
+  ]
+}
