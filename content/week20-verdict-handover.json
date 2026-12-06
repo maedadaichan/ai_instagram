@@ -1,0 +1,50 @@
+{
+  "series": "AI導入の現場で教えていること #104",
+  "output": "images/week20-verdict-handover.mp4",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "引き継ぎ資料、\n[AIに頼んでいい?]",
+      "sub": "ナシが1つあります",
+      "sec": 2.5,
+      "result_title": "今日判定するのはこの3つ",
+      "result": [
+        "自分のメモを手順にまとめる",
+        "抜けている項目を聞く",
+        "パスワードも入れて整理"
+      ]
+    },
+    {
+      "type": "verdict",
+      "label": "メモを\n手順にまとめる",
+      "stamp": "アリ",
+      "good": true,
+      "sub": "順番は自分で確認",
+      "sec": 2.0
+    },
+    {
+      "type": "verdict",
+      "label": "抜けている\n項目を聞く",
+      "stamp": "アリ",
+      "good": true,
+      "sub": "「足りない項目は?」と聞く",
+      "sec": 2.0
+    },
+    {
+      "type": "verdict",
+      "label": "パスワードも\n入れて整理",
+      "stamp": "ナシ",
+      "good": false,
+      "sub": "IDやパスワードは入力しない",
+      "sec": 2.0
+    },
+    {
+      "type": "ab",
+      "text": "引き継ぎ資料、どう作ってる?",
+      "a": "一から書く",
+      "b": "AIでたたき台",
+      "sub": "コメントに絵文字1つでOK",
+      "sec": 2.5
+    }
+  ]
+}
