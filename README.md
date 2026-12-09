@@ -10,7 +10,7 @@ Instagram Graph APIを使った投稿自動化ツールです。
 |---|---|---|
 | `ai_instagram_daily_post` | 毎日19:00 | キューの先頭を1件投稿(1日1本) |
 | `ai_instagram_analysis` | 月木20:00 | 投稿状況と反応を分析し、改善案3件つきでレポート作成・通知 |
-| `ai_instagram_content_refill` | 水日21:00 | 残り9件以下なら6本制作してキューに追加 |
+| `ai_instagram_content_refill` | 停止中(2026-12-09〜) | 残り9件以下なら6本制作してキューに追加 |
 
 - リールは `reel_builder.py` が台本JSON(`content/`)から生成します。Chrome不要で、BGMと効果音も合成します。
 - 制作ルールは [docs/content_playbook.md](docs/content_playbook.md) にまとめています。
